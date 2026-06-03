@@ -1,0 +1,1508 @@
+###############################################################################
+#
+# IAR ELF Linker V9.40.1.364/W64 for ARM                  17/May/2026  22:07:20
+# Copyright 2007-2023 IAR Systems AB.
+#
+#    Output file  =
+#        D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\Debug_m7_1\Exe\cyt4bb7_cm_7_1.out
+#    Map file     =
+#        D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\List\cyt4bb7_cm_7_1.map
+#    Command line =
+#        -f "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\Debug_m7_1\Exe\cyt4bb7_cm_7_1.out.rsp"
+#        ("D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\balance_test.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\cam.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\user_8514941877209965082.dir\cm7_1_isr.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\adc_11722776235721520015.dir\cy_adc.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\button_4990804375159372270.dir\cy_button.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\canfd_1800690984773873875.dir\cy_canfd.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\cpu_15938736945165268644.dir\cy_cpu.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\crypto_1190170608956581615.dir\cy_crypto_config.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\eth_phy_18133017486186456677.dir\cy_dp83867.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ethernet_6029839089178797009.dir\cy_ethif.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\evtgen_3404189088603873129.dir\cy_evtgen.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\flash_8529866181315662935.dir\cy_flash.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\gpio_3999404635324069351.dir\cy_gpio.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\audioss_1346650047966882938.dir\cy_i2s.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\rev_b_6162237342861132223.dir\cy_interrupt_map.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ipc_10145506163450686023.dir\cy_ipc_drv.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ipc_10145506163450686023.dir\cy_ipc_pipe.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ipc_10145506163450686023.dir\cy_ipc_sema.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\lin_18429031207028094880.dir\cy_lin.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\lvd_6353935867039560245.dir\cy_lvd.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\mcwdt_4052485907822033969.dir\cy_mcwdt.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\dma_12106025507578611576.dir\cy_mdma.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\mpu_5663187252346826382.dir\cy_mpu.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\flash_864493325053435817.dir\cy_mw_flash.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\dma_12106025507578611576.dir\cy_pdma.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\power_14453085144426420577.dir\cy_power.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\prot_10722960861768657883.dir\cy_prot.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir\cy_scb_common.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir\cy_scb_ezi2c.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir\cy_scb_i2c.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir\cy_scb_spi.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir\cy_scb_uart.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sd_host_2982766354293506895.dir\cy_sd_host.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\semihosting_143864889731838620.dir\cy_semihosting.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smartio_5451710003740070188.dir\cy_smartio.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_427648126384146252.dir\cy_smif.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir\cy_smif_device_common.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir\cy_smif_hb_flash.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_427648126384146252.dir\cy_smif_memslot.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir\cy_smif_s25fl.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir\cy_smif_s25fs.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir\cy_smif_semp.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_427648126384146252.dir\cy_smif_ver_specific.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\srom_13018798572330080582.dir\cy_srom.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sw_timer_4215635015939382130.dir\cy_sw_tmr.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysclk_16149231235676103872.dir\cy_sysclk.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysflt_12293435975120599261.dir\cy_sysflt.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysint_7435970359207984181.dir\cy_sysint.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syslib_16330585751512546975.dir\cy_syslib.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syslib_16330585751512546975.dir\cy_syslib_iar.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syspm_10887939769544754770.dir\cy_syspm.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysreghc_17676636058511625587.dir\cy_sysreghc.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysreset_14586141425677365288.dir\cy_sysreset.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysrtc_10747768817563771611.dir\cy_sysrtc.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\systick_16016591671695740695.dir\cy_systick.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syswdt_9118657615806274156.dir\cy_syswdt.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir\cy_tcpwm.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_counter.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_pwm.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_quaddec.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir\cy_tcpwm_sr.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\trigmux_9729677290734583340.dir\cy_trigmux.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\utils_13671258828325163186.dir\data_process.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ethernet_6029839089178797009.dir\edd.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ethernet_6029839089178797009.dir\edd_rx.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ethernet_6029839089178797009.dir\edd_tx.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\module_15521746999243863668.dir\imu_posture.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\module_15521746999243863668.dir\imu_posture_kalman_filter.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\ins_task.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\task_6200921306491926265.dir\interactive.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\ips_display.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\ips_task.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\user_8514941877209965082.dir\main_cm7_1.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\mcu_uart_task.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\task_6200921306491926265.dir\schedule.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_components_14936052685886095442.dir\seekfree_assistant.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_components_14936052685886095442.dir\seekfree_assistant_interface.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\driver_17621554013758606602.dir\self_driver_exti.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\driver_17621554013758606602.dir\self_driver_gpio.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\driver_17621554013758606602.dir\self_driver_pwm.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir\small_driver_uart_control.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\startup_479057977785470282.dir\startup.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\startup_479057977785470282.dir\startup_cm7.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\rev_b_4986922561640112550.dir\system_tviibh4m_cm7.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\task_6200921306491926265.dir\tasks.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir\zf_common_clock.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir\zf_common_debug.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir\zf_common_fifo.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir\zf_common_font.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir\zf_common_function.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir\zf_common_interrupt.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_ble6a20.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_dl1a.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_dl1b.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_gnss.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_icm20602.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_imu660ra.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_imu660rb.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_imu660rc.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_imu963ra.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_ips114.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_ips200.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_ips200pro.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_key.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_lora3a22.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_menc15a.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_mt9v03x.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_oled.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_pmw3901.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_tft180.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_tsl1401.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_type.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_uart_receiver.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_wifi_spi.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_wifi_uart.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir\zf_device_wireless_uart.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_adc.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_delay.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_dma.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_encoder.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_exti.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_flash.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_gpio.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_ipc.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_pit.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_pwm.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_soft_iic.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_soft_spi.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_spi.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_timer.o"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir\zf_driver_uart.o"
+#        --no_out_extension -o "D:\Competition\21st smart
+#        car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\Debug_m7_1\Exe\cyt4bb7_cm_7_1.out"
+#        --config_def _CORE_cm7_1_=0 --config_def _LINK_flash_=0 --map
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\List\cyt4bb7_cm_7_1.map"
+#        --config "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu
+#        -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\..\icf\linker_directives_tviibh.icf"
+#        --semihosting "D:\Competition\21st smart car\Car\Legged_Wheel_co -
+#        no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\..\..\..\libraries\sdk\tviibh4m\src\drivers\crypto\libs\libcrypto_server_cm0plus_iar.a"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\..\..\..\libraries\zf_device\zf_device_config.a"
+#        "D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\..\..\..\libraries\sdk\common\hdr\cmsis\dsp\iar_cortexM7lf_math.a"
+#        --entry __iar_program_start --vfe --text_out locale --cpu=Cortex-M7
+#        --fpu=VFPv5_d16) --dependencies=n "D:\Competition\21st smart
+#        car\Car\Legged_Wheel_co - no_Menu -
+#        0core_cllect\Legged_Wheel_co\project\iar\project_config\Debug_m7_1\Exe\cyt4bb7_cm_7_1.out.iar_deps"
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__Heap_Handler  = Basic
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at start of [from 0x1028'0000 to 0x1040'ffff] { section .intvec };
+"P1":  place in [from 0x1028'0000 to 0x1040'ffff] { ro };
+"P2":  place in [from 0x2808'0000 to 0x280b'ffff] { rw };
+define block HEAP with size = 1K, alignment = 8 { };
+define block CSTACK with size = 8K, alignment = 8 { };
+define block HEAP_STACK { block HEAP, last block CSTACK };
+"A1":  place at end of [from 0x2808'0000 to 0x280b'ffff] { block HEAP_STACK };
+do not initialize { section .intvec_ram };
+initialize by copy { rw };
+
+No sections matched the following patterns:
+
+  ro section .sflash_app_prot  in "P6"
+  ro section .sflash_nar       in "P4"
+  ro section .sflash_pkey      in "P5"
+  ro section .sflash_toc2      in "P7"
+  ro section .sflash_uf_rows   in "P3"
+  ro section .work_flash       in "P8"
+  section .global_ram_data     in "P9"
+
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                        0x80
+  .intvec            ro code  0x1028'0000    0x80  startup_cm7.o [33]
+                            - 0x1028'0080    0x80
+
+"P1":                                      0x7690
+  .text              ro code  0x1028'0080   0xeae  xprintffull_nomb.o [54]
+  .text              ro code  0x1028'0f2e    0x7e  lz77_init_single.o [56]
+  .text              ro code  0x1028'0fac    0x16  strchr.o [56]
+  .text              ro code  0x1028'0fc2     0xa  xsprout.o [54]
+  .text              ro code  0x1028'0fcc    0x40  xfail_s.o [54]
+  .text              ro code  0x1028'100c    0x36  strlen.o [56]
+  .text              ro code  0x1028'1044    0x58  memchr.o [56]
+  .text              ro code  0x1028'109c    0xa6  ABImemcpy.o [56]
+  .text              ro code  0x1028'1144    0x70  frexp.o [55]
+  .text              ro code  0x1028'11b4    0x34  DblCmpLe.o [55]
+  .text              ro code  0x1028'11e8    0x34  DblCmpGe.o [55]
+  .text              ro code  0x1028'121c   0x104  ldexp.o [55]
+  .text              ro code  0x1028'1320     0xe  DblToS32.o [55]
+  .text              ro code  0x1028'132e     0xe  S32ToDbl.o [55]
+  .text              ro code  0x1028'133c    0x12  DblSub.o [55]
+  .text              ro code  0x1028'134e    0x12  DblDiv.o [55]
+  .text              ro code  0x1028'1360     0xe  DblToU32.o [55]
+  .text              ro code  0x1028'136e     0xe  U32ToDbl.o [55]
+  .text              ro code  0x1028'137c    0x12  DblMul.o [55]
+  .text              ro code  0x1028'1390   0x230  I64DivMod.o [56]
+  .text              ro code  0x1028'15c0     0x6  abort.o [54]
+  .text              ro code  0x1028'15c8     0x2  I64DivZer.o [56]
+  .text              ro code  0x1028'15cc    0x14  exit.o [57]
+  .text              ro code  0x1028'15e0   0xb54  zf_device_ips200.o [52]
+  .text              ro code  0x1028'2134   0x9a8  zf_driver_spi.o [53]
+  .text              ro code  0x1028'2adc   0x3dc  zf_common_debug.o [50]
+  .text              ro code  0x1028'2eb8    0x16  vla_alloc.o [54]
+  .text              ro code  0x1028'2ed0   0x110  zf_driver_gpio.o [53]
+  .text              ro code  0x1028'2fe0   0x284  zf_driver_delay.o [53]
+  .text              ro code  0x1028'3264    0x66  ABImemset.o [56]
+  .text              ro code  0x1028'32cc   0x194  cy_gpio.o [14]
+  .text              ro code  0x1028'3460   0x1f0  cy_scb_spi.o [26]
+  .text              ro code  0x1028'3650    0x40  sprintf.o [54]
+  .text              ro code  0x1028'3690   0xaec  zf_driver_uart.o [53]
+  .text              ro code  0x1028'417c   0x448  zf_common_fifo.o [50]
+  .text              ro code  0x1028'45c4    0xe2  zf_common_interrupt.o [50]
+  .text              ro code  0x1028'46a8   0x13c  heap0.o [54]
+  .text              ro code  0x1028'47e4     0x4  heaptramp0.o [54]
+  .text              ro code  0x1028'47e8   0x192  cy_tcpwm_counter.o [46]
+  .text              ro code  0x1028'497a     0xc  cy_tcpwm.o [46]
+  .text              ro code  0x1028'4988     0x6  ABImemclr4.o [56]
+  .text              ro code  0x1028'4990   0x314  cy_scb_uart.o [26]
+  .text              ro code  0x1028'4ca4    0x20  zf_driver_pwm.o [53]
+  .text              ro code  0x1028'4cc4    0xac  cy_sysint.o [37]
+  .text              ro code  0x1028'4d70    0x2c  xgetmemchunk.o [54]
+  .text              ro code  0x1028'4d9c    0x32  ABImemset48.o [56]
+  .text              ro code  0x1028'4dd0   0x8e8  cy_sysclk.o [35]
+  .text              ro code  0x1028'56b8    0x70  strncpy.o [56]
+  .text              ro code  0x1028'5728    0xa8  cy_syslib.o [38]
+  .text              ro code  0x1028'57d0     0x2  cy_syslib.o [38]
+  .rodata            const    0x1028'57d4   0x5f0  zf_common_font.o [50]
+  .text              ro code  0x1028'5dc4   0x290  main_cm7_1.o [48]
+  .text              ro code  0x1028'6054    0x1c  zf_common_clock.o [50]
+  .text              ro code  0x1028'6070    0xdc  zf_device_wireless_uart.o [52]
+  .text              ro code  0x1028'614c     0xe  ips_display.o [21]
+  .text              ro code  0x1028'615c    0x28  printf.o [54]
+  .text              ro code  0x1028'6184   0x150  system_tviibh4m_cm7.o [24]
+  .text              ro code  0x1028'62d4    0x44  zf_device_type.o [52]
+  .text              ro code  0x1028'6318     0x8  startup_cm7.o [33]
+  .text              ro code  0x1028'6320     0x6  startup_cm7.o [33]
+  .rodata            const    0x1028'6328   0x228  zf_common_font.o [50]
+  .text              ro code  0x1028'6550   0x204  startup.o [33]
+  .text              ro code  0x1028'6754   0x198  cy_interrupt_map.o [25]
+  .text              ro code  0x1028'68ec   0x138  zf_device_uart_receiver.o [52]
+  .text              ro code  0x1028'6a24    0x4c  zf_driver_timer.o [53]
+  .text              ro code  0x1028'6a70   0x114  zf_device_gnss.o [52]
+  .text              ro code  0x1028'6b84    0x2a  strncmp.o [54]
+  .text              ro code  0x1028'6bb0    0xc4  small_driver_uart_control.o [21]
+  .text              ro code  0x1028'6c74    0xb0  startup_cm7.o [33]
+  .rodata            const    0x1028'6d24    0x94  cy_sysclk.o [35]
+  .rodata            const    0x1028'6db8    0x94  cy_sysclk.o [35]
+  .rodata            const    0x1028'6e4c    0x94  system_tviibh4m_cm7.o [24]
+  .rodata            const    0x1028'6ee0    0x8c  zf_device_wireless_uart.o [52]
+  .rodata            const    0x1028'6f6c    0x84  zf_device_ips200.o [52]
+  .rodata            const    0x1028'6ff0    0x80  zf_common_fifo.o [50]
+  .rodata            const    0x1028'7070    0x80  zf_driver_spi.o [53]
+  .rodata            const    0x1028'70f0    0x80  zf_driver_uart.o [53]
+  .text              ro code  0x1028'7170    0x66  cm7_1_isr.o [48]
+  .text              ro code  0x1028'71d8     0x8  mcu_uart_task.o [21]
+  .text              ro code  0x1028'71e0    0x38  zero_init3.o [56]
+  .rodata            const    0x1028'7218    0x28  main_cm7_1.o [48]
+  .text              ro code  0x1028'7240    0x28  data_init.o [56]
+  .text              ro code  0x1028'7268    0x22  fpinit_M.o [55]
+  .iar.init_table    const    0x1028'728c    0x20  - Linker created -
+  .text              ro code  0x1028'72ac    0x20  startup_cm7.o [33]
+  .text              ro code  0x1028'72cc    0x20  putchar.o [54]
+  .text              ro code  0x1028'72f0    0x1e  cy_syslib_iar.o [38]
+  .text              ro code  0x1028'7310    0x1e  cmain.o [56]
+  .text              ro code  0x1028'7330     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7334     0x4  exit.o [54]
+  .text              ro code  0x1028'7338     0xa  cexit.o [56]
+  .rodata            const    0x1028'7344    0x1c  zf_common_debug.o [50]
+  .text              ro code  0x1028'7360    0x1c  startup_cm7.o [33]
+  .text              ro code  0x1028'737c    0x1c  cstartup_M.o [56]
+  .rodata            const    0x1028'7398    0x18  startup.o [33]
+  .rodata            const    0x1028'73b0    0x18  system_tviibh4m_cm7.o [24]
+  .rodata            const    0x1028'73c8    0x18  zf_common_debug.o [50]
+  .text              ro code  0x1028'73e0    0x16  xprout.o [54]
+  .rodata            const    0x1028'73f8    0x14  main_cm7_1.o [48]
+  .rodata            const    0x1028'740c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'741c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'742c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'743c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'744c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'745c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'746c    0x10  main_cm7_1.o [48]
+  .rodata            const    0x1028'747c    0x10  small_driver_uart_control.o [21]
+  .rodata            const    0x1028'748c    0x10  zf_common_debug.o [50]
+  .rodata            const    0x1028'749c    0x10  zf_common_debug.o [50]
+  .rodata            const    0x1028'74ac     0xc  main_cm7_1.o [48]
+  .rodata            const    0x1028'74b8     0xc  main_cm7_1.o [48]
+  .rodata            const    0x1028'74c4     0xc  main_cm7_1.o [48]
+  .rodata            const    0x1028'74d0     0xc  zf_common_debug.o [50]
+  .rodata            const    0x1028'74dc     0xc  zf_common_debug.o [50]
+  .text              ro code  0x1028'74e8     0xc  cy_syslib.o [38]
+  .rodata            const    0x1028'74f4     0x8  cy_sysclk.o [35]
+  .rodata            const    0x1028'74fc     0x8  main_cm7_1.o [48]
+  .rodata            const    0x1028'7504     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'7508     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'750c     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'7510     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'7514     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'7518     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'751c     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'7520     0x4  cy_interrupt_map.o [25]
+  .rodata            const    0x1028'7524     0x4  cy_scb_spi.o [26]
+  .rodata            const    0x1028'7528     0x4  cy_scb_spi.o [26]
+  .rodata            const    0x1028'752c     0x4  cy_scb_spi.o [26]
+  .rodata            const    0x1028'7530     0x4  cy_scb_spi.o [26]
+  .rodata            const    0x1028'7534     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7538     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'753c     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7540     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7544     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7548     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'754c     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7550     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7554     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'7558     0x4  cy_scb_uart.o [26]
+  .rodata            const    0x1028'755c     0x4  cy_sysint.o [37]
+  .rodata            const    0x1028'7560     0x4  cy_sysint.o [37]
+  .rodata            const    0x1028'7564     0x4  cy_tcpwm_counter.o [46]
+  .rodata            const    0x1028'7568     0x4  cy_tcpwm_counter.o [46]
+  .rodata            const    0x1028'756c     0x4  cy_tcpwm_counter.o [46]
+  .rodata            const    0x1028'7570     0x4  cy_tcpwm_counter.o [46]
+  .rodata            const    0x1028'7574     0x4  cy_tcpwm_counter.o [46]
+  .text              ro code  0x1028'7578     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'757c     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7580     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7584     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7588     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'758c     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7590     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7594     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'7598     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'759c     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'75a0     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'75a4     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'75a8     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'75ac     0x4  startup_cm7.o [33]
+  .text              ro code  0x1028'75b0     0x4  startup_cm7.o [33]
+  .rodata            const    0x1028'75b4     0x0  zero_init3.o [56]
+  .rodata            const    0x1028'75b4     0x0  lz77_init_single.o [56]
+  Initializer bytes  const    0x1028'75b4    0x72  <for P2-1>
+                            - 0x1028'7626  0x75a6
+
+Absolute sections:                         0x584c
+  .noinit            uninit   0x2800'1000  0x584c  main_cm7_1.o [48]
+                            - 0x2800'684c  0x584c
+
+"P2", part 1 of 3:                          0x750
+  P2-1                        0x2808'0000   0x750  <Init block>
+    .data            inited   0x2808'0000   0x6ec  cy_interrupt_map.o [25]
+    .data            inited   0x2808'06ec     0x4  cy_interrupt_map.o [25]
+    .data            inited   0x2808'06f0     0x4  zf_device_type.o [52]
+    .data            inited   0x2808'06f4     0x4  zf_device_type.o [52]
+    .data            inited   0x2808'06f8    0x10  zf_driver_spi.o [53]
+    .data            inited   0x2808'0708    0x1c  zf_driver_uart.o [53]
+    .data            inited   0x2808'0724    0x1c  zf_driver_uart.o [53]
+    .data            inited   0x2808'0740     0x2  zf_device_ips200.o [52]
+    .data            inited   0x2808'0742     0x2  zf_device_ips200.o [52]
+    .data            inited   0x2808'0744     0x2  zf_device_ips200.o [52]
+    .data            inited   0x2808'0746     0x2  zf_device_ips200.o [52]
+    .data            inited   0x2808'0748     0x2  zf_driver_delay.o [53]
+    .data            inited   0x2808'074a     0x1  zf_common_debug.o [50]
+    .data            inited   0x2808'074b     0x1  zf_device_ips200.o [52]
+    .data            inited   0x2808'074c     0x1  zf_device_ips200.o [52]
+    .data            inited   0x2808'074d     0x1  zf_device_ips200.o [52]
+    .data            inited   0x2808'074e     0x1  zf_device_ips200.o [52]
+    .data            inited   0x2808'074f     0x1  zf_driver_delay.o [53]
+                            - 0x2808'0750   0x750
+
+"P2", part 2 of 3:                          0x54c
+  .bss               zero     0x2808'0750   0x188  zf_driver_uart.o [53]
+  .bss               zero     0x2808'08d8    0x80  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0958    0x80  zf_device_gnss.o [52]
+  .bss               zero     0x2808'09d8    0x80  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0a58    0x70  cy_syslib.o [38]
+  .bss               zero     0x2808'0ac8    0x70  zf_driver_uart.o [53]
+  .bss               zero     0x2808'0b38    0x40  zf_device_wireless_uart.o [52]
+  .bss               zero     0x2808'0b78    0x1c  zf_device_uart_receiver.o [52]
+  .bss               zero     0x2808'0b94    0x18  cy_sysclk.o [35]
+  .bss               zero     0x2808'0bac    0x18  cy_syslib.o [38]
+  .bss               zero     0x2808'0bc4    0x18  zf_common_debug.o [50]
+  .bss               zero     0x2808'0bdc    0x18  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0bf4    0x18  zf_device_wireless_uart.o [52]
+  .bss               zero     0x2808'0c0c    0x14  small_driver_uart_control.o [21]
+  .bss               zero     0x2808'0c20    0x14  zf_common_debug.o [50]
+  .bss               zero     0x2808'0c34    0x10  zf_device_uart_receiver.o [52]
+  .bss               zero     0x2808'0c44     0x8  zf_driver_uart.o [53]
+  .bss               zero     0x2808'0c4c     0x8  zf_driver_uart.o [53]
+  .bss               zero     0x2808'0c54     0x8  heap0.o [54]
+  .bss               zero     0x2808'0c5c     0x4  cy_syslib.o [38]
+  .bss               zero     0x2808'0c60     0x4  system_tviibh4m_cm7.o [24]
+  .bss               zero     0x2808'0c64     0x4  system_tviibh4m_cm7.o [24]
+  .bss               zero     0x2808'0c68     0x4  system_tviibh4m_cm7.o [24]
+  .bss               zero     0x2808'0c6c     0x4  system_tviibh4m_cm7.o [24]
+  .bss               zero     0x2808'0c70     0x4  system_tviibh4m_cm7.o [24]
+  .bss               zero     0x2808'0c74     0x4  zf_common_clock.o [50]
+  .bss               zero     0x2808'0c78     0x4  zf_common_interrupt.o [50]
+  .bss               zero     0x2808'0c7c     0x4  zf_driver_spi.o [53]
+  .bss               zero     0x2808'0c80     0x4  zf_driver_timer.o [53]
+  .bss               zero     0x2808'0c84     0x4  xgetmemchunk.o [54]
+  .bss               zero     0x2808'0c88     0x4  xfail_s.o [54]
+  .bss               zero     0x2808'0c8c     0x1  cy_sysclk.o [35]
+  .bss               zero     0x2808'0c8d     0x1  zf_common_debug.o [50]
+  .bss               zero     0x2808'0c8e     0x1  zf_common_debug.o [50]
+  .bss               zero     0x2808'0c8f     0x1  zf_common_debug.o [50]
+  .bss               zero     0x2808'0c90     0x1  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0c91     0x1  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0c92     0x1  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0c93     0x1  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0c94     0x1  zf_device_gnss.o [52]
+  .bss               zero     0x2808'0c95     0x1  zf_device_ips200.o [52]
+  .bss               zero     0x2808'0c96     0x1  zf_device_ips200.o [52]
+  .bss               zero     0x2808'0c97     0x1  zf_device_type.o [52]
+  .bss               zero     0x2808'0c98     0x1  zf_device_uart_receiver.o [52]
+  .bss               zero     0x2808'0c99     0x1  zf_device_wireless_uart.o [52]
+                            - 0x2808'0c9a   0x54a
+
+"P2", part 3 of 3:                           0x80
+  .intvec_ram        uninit   0x2808'0d00    0x80  startup_cm7.o [33]
+                            - 0x2808'0d80    0x80
+
+"A1":                                      0x2400
+  HEAP_STACK                  0x280b'dc00  0x2400  <Block>
+    HEAP                      0x280b'dc00   0x400  <Block>
+      HEAP           uninit   0x280b'dc00   0x400  <Block tail>
+    CSTACK                    0x280b'e000  0x2000  <Block>
+      CSTACK         uninit   0x280b'e000  0x2000  <Block tail>
+                            - 0x280c'0000  0x2400
+
+Unused ranges:
+
+         From           To       Size
+         ----           --       ----
+  0x1028'7710  0x1040'ffff  0x18'88f0
+  0x2808'0c9c  0x2808'0cff       0x64
+  0x2808'0d80  0x280b'dbff   0x3'ce80
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x54a:
+          0x2808'0750  0x54a
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x72 (6% of destination):
+          0x1028'75b4   0x72
+    1 destination range, total size 0x750:
+          0x2808'0000  0x750
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                       ro code  ro data  rw data  rw data
+                                                             (abs)
+    ------                       -------  -------  -------  -------
+command line/config:
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\adc_11722776235721520015.dir: [1]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\audioss_1346650047966882938.dir: [2]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\button_4990804375159372270.dir: [3]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\canfd_1800690984773873875.dir: [4]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\cpu_15938736945165268644.dir: [5]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\crypto_1190170608956581615.dir: [6]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\dma_12106025507578611576.dir: [7]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\driver_17621554013758606602.dir: [8]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\eth_phy_18133017486186456677.dir: [9]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ethernet_6029839089178797009.dir: [10]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\evtgen_3404189088603873129.dir: [11]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\flash_8529866181315662935.dir: [12]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\flash_864493325053435817.dir: [13]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\gpio_3999404635324069351.dir: [14]
+    cy_gpio.o                        404
+    ---------------------------------------------------------------
+    Total:                           404
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ipc_10145506163450686023.dir: [15]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\lin_18429031207028094880.dir: [16]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\lvd_6353935867039560245.dir: [17]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\mcwdt_4052485907822033969.dir: [18]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\module_15521746999243863668.dir: [19]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\mpu_5663187252346826382.dir: [20]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir: [21]
+    ips_display.o                     14
+    mcu_uart_task.o                    8
+    small_driver_uart_control.o      196       16       20
+    ---------------------------------------------------------------
+    Total:                           218       16       20
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\power_14453085144426420577.dir: [22]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\prot_10722960861768657883.dir: [23]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\rev_b_4986922561640112550.dir: [24]
+    system_tviibh4m_cm7.o            336      172       20
+    ---------------------------------------------------------------
+    Total:                           336      172       20
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\rev_b_6162237342861132223.dir: [25]
+    cy_interrupt_map.o               408      140    1'776
+    ---------------------------------------------------------------
+    Total:                           408      140    1'776
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir: [26]
+    cy_scb_spi.o                     496       16
+    cy_scb_uart.o                    788       40
+    ---------------------------------------------------------------
+    Total:                         1'284       56
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sd_host_2982766354293506895.dir: [27]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\semihosting_143864889731838620.dir: [28]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smartio_5451710003740070188.dir: [29]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_427648126384146252.dir: [30]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir: [31]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\srom_13018798572330080582.dir: [32]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\startup_479057977785470282.dir: [33]
+    startup.o                        516       24
+    startup_cm7.o                    442               128
+    ---------------------------------------------------------------
+    Total:                           958       24      128
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sw_timer_4215635015939382130.dir: [34]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysclk_16149231235676103872.dir: [35]
+    cy_sysclk.o                    2'280      304       25
+    ---------------------------------------------------------------
+    Total:                         2'280      304       25
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysflt_12293435975120599261.dir: [36]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysint_7435970359207984181.dir: [37]
+    cy_sysint.o                      172        8
+    ---------------------------------------------------------------
+    Total:                           172        8
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syslib_16330585751512546975.dir: [38]
+    cy_syslib.o                      182               140
+    cy_syslib_iar.o                   30
+    ---------------------------------------------------------------
+    Total:                           212               140
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syspm_10887939769544754770.dir: [39]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysreghc_17676636058511625587.dir: [40]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysreset_14586141425677365288.dir: [41]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysrtc_10747768817563771611.dir: [42]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\systick_16016591671695740695.dir: [43]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syswdt_9118657615806274156.dir: [44]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\task_6200921306491926265.dir: [45]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir: [46]
+    cy_tcpwm.o                        12
+    cy_tcpwm_counter.o               402       20
+    ---------------------------------------------------------------
+    Total:                           414       20
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\trigmux_9729677290734583340.dir: [47]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\user_8514941877209965082.dir: [48]
+    cm7_1_isr.o                      102
+    main_cm7_1.o                     656      216            22'604
+    ---------------------------------------------------------------
+    Total:                           758      216            22'604
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\utils_13671258828325163186.dir: [49]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir: [50]
+    zf_common_clock.o                 28                 4
+    zf_common_debug.o                988      108       48
+    zf_common_fifo.o               1'096      128
+    zf_common_font.o                        2'072
+    zf_common_interrupt.o            226                 4
+    ---------------------------------------------------------------
+    Total:                         2'338    2'308       56
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_components_14936052685886095442.dir: [51]
+    ---------------------------------------------------------------
+    Total:
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir: [52]
+    zf_device_gnss.o                 276               413
+    zf_device_ips200.o             2'900      132       14
+    zf_device_type.o                  68                 9
+    zf_device_uart_receiver.o        312                45
+    zf_device_wireless_uart.o        220      140       89
+    ---------------------------------------------------------------
+    Total:                         3'776      272      570
+
+D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir: [53]
+    zf_driver_delay.o                644        1        3
+    zf_driver_gpio.o                 272
+    zf_driver_pwm.o                   32
+    zf_driver_spi.o                2'472      129       20
+    zf_driver_timer.o                 76                 4
+    zf_driver_uart.o               2'796      132      576
+    ---------------------------------------------------------------
+    Total:                         6'292      262      603
+
+dl7M_tln.a: [54]
+    abort.o                            6
+    exit.o                             4
+    heap0.o                          316                 8
+    heaptramp0.o                       4
+    printf.o                          40
+    putchar.o                         32
+    sprintf.o                         64
+    strncmp.o                         42
+    vla_alloc.o                       22
+    xfail_s.o                         64                 4
+    xgetmemchunk.o                    44                 4
+    xprintffull_nomb.o             3'758
+    xprout.o                          22
+    xsprout.o                         10
+    ---------------------------------------------------------------
+    Total:                         4'428                16
+
+m7M_tlv.a: [55]
+    DblCmpGe.o                        52
+    DblCmpLe.o                        52
+    DblDiv.o                          18
+    DblMul.o                          18
+    DblSub.o                          18
+    DblToS32.o                        14
+    DblToU32.o                        14
+    S32ToDbl.o                        14
+    U32ToDbl.o                        14
+    fpinit_M.o                        34
+    frexp.o                          112
+    ldexp.o                          260
+    ---------------------------------------------------------------
+    Total:                           620
+
+rt7M_tl.a: [56]
+    ABImemclr4.o                       6
+    ABImemcpy.o                      166
+    ABImemset.o                      102
+    ABImemset48.o                     50
+    I64DivMod.o                      560
+    I64DivZer.o                        2
+    cexit.o                           10
+    cmain.o                           30
+    cstartup_M.o                      28
+    data_init.o                       40
+    lz77_init_single.o               126
+    memchr.o                          88
+    strchr.o                          22
+    strlen.o                          54
+    strncpy.o                        112
+    zero_init3.o                      56
+    ---------------------------------------------------------------
+    Total:                         1'452
+
+shb_l.a: [57]
+    exit.o                            20
+    ---------------------------------------------------------------
+    Total:                            20
+
+    Gaps                              36       10
+    Linker created                             32    9'216
+-------------------------------------------------------------------
+    Grand Total:                  26'406    3'840   12'570   22'604
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address    Size  Type      Object
+-----                       -------    ----  ----      ------
+.iar.init_table$$Base   0x1028'728c           --   Gb  - Linker created -
+.iar.init_table$$Limit  0x1028'72ac           --   Gb  - Linker created -
+?main                   0x1028'7311          Code  Gb  cmain.o [56]
+Aldata                  0x2808'0c54     0x8  Data  Lc  heap0.o [54]
+BusFault_Handler        0x1028'7581          Code  Wk  startup_cm7.o [33]
+CSTACK$$Base            0x280b'e000           --   Gb  - Linker created -
+CSTACK$$Limit           0x280c'0000           --   Gb  - Linker created -
+CopyVectorTable         0x1028'66f1    0x34  Code  Lc  startup.o [33]
+CpuUserInt0_Handler     0x1028'6773    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt10_Handler    0x1028'759d          Code  Wk  startup_cm7.o [33]
+CpuUserInt11_Handler    0x1028'75a1          Code  Wk  startup_cm7.o [33]
+CpuUserInt12_Handler    0x1028'75a5          Code  Wk  startup_cm7.o [33]
+CpuUserInt13_Handler    0x1028'75a9          Code  Wk  startup_cm7.o [33]
+CpuUserInt14_Handler    0x1028'75ad          Code  Wk  startup_cm7.o [33]
+CpuUserInt15_Handler    0x1028'75b1          Code  Wk  startup_cm7.o [33]
+CpuUserInt1_Handler     0x1028'6799    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt2_Handler     0x1028'67bf    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt3_Handler     0x1028'67e5    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt4_Handler     0x1028'680b    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt5_Handler     0x1028'6831    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt6_Handler     0x1028'6857    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt7_Handler     0x1028'687d    0x26  Code  Gb  cy_interrupt_map.o [25]
+CpuUserInt8_Handler     0x1028'7595          Code  Wk  startup_cm7.o [33]
+CpuUserInt9_Handler     0x1028'7599          Code  Wk  startup_cm7.o [33]
+Cy_DefaultUserHandler   0x1028'6771     0x2  Code  Gb  cy_interrupt_map.o [25]
+Cy_GPIO_ClearInterrupt  0x1028'339f     0xe  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_Clr             0x1028'2ee5     0xa  Code  Lc  zf_driver_gpio.o [53]
+Cy_GPIO_Pin_Init        0x1028'33e3    0x72  Code  Gb  cy_gpio.o [14]
+Cy_GPIO_Read            0x1028'2ed1     0xa  Code  Lc  zf_driver_gpio.o [53]
+Cy_GPIO_Set             0x1028'2edb     0xa  Code  Lc  zf_driver_gpio.o [53]
+Cy_GPIO_SetDriveSel     0x1028'3381    0x1e  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetDrivemode    0x1028'3331    0x1c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetHSIOM        0x1028'32cd    0x4c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetInterruptEdge
+                        0x1028'33c7    0x1c  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetInterruptMask
+                        0x1028'33ad    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetSlewRate     0x1028'3367    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_SetVtrip        0x1028'334d    0x1a  Code  Lc  cy_gpio.o [14]
+Cy_GPIO_Write           0x1028'3319    0x18  Code  Lc  cy_gpio.o [14]
+Cy_RestoreIRQ           0x1028'6321          Code  Gb  startup_cm7.o [33]
+Cy_SCB_ClearRxFifo      0x1028'3845    0x1e  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_ClearRxInterrupt
+                        0x1028'38ab     0xa  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_ClearTxInterrupt
+                        0x1028'38c1     0xa  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_GetFifoSize      0x1028'2171    0x12  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_GetNumInRxFifo   0x1028'383b     0xa  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_GetNumInTxFifo   0x1028'213b     0xa  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_GetNumInTxFifo   0x1028'3869     0xa  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_GetRxInterruptMask
+                        0x1028'38a5     0x6  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_GetTxInterruptMask
+                        0x1028'38bb     0x6  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_GetTxSrValid     0x1028'2145     0xa  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_GetTxSrValid     0x1028'3873     0xa  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_IsTxComplete     0x1028'214f    0x22  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_IsTxComplete     0x1028'387d    0x22  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_ReadRxFifo       0x1028'3835     0x6  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_SPI_Enable       0x1028'2183     0xa  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_SPI_Init         0x1028'3461   0x1d8  Code  Gb  cy_scb_spi.o [26]
+Cy_SCB_SPI_SetActiveSlaveSelect
+                        0x1028'218d     0xc  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_SetRxInterruptMask
+                        0x1028'389f     0x6  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_SetTxInterruptMask
+                        0x1028'38b5     0x6  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_UART_DeInit      0x1028'4c15    0x5c  Code  Gb  cy_scb_uart.o [26]
+Cy_SCB_UART_Enable      0x1028'38cb     0xa  Code  Lc  zf_driver_uart.o [53]
+Cy_SCB_UART_Init        0x1028'4991   0x284  Code  Gb  cy_scb_uart.o [26]
+Cy_SCB_WriteTxFifo      0x1028'2135     0x6  Code  Lc  zf_driver_spi.o [53]
+Cy_SCB_WriteTxFifo      0x1028'3863     0x6  Code  Lc  zf_driver_uart.o [53]
+Cy_SaveIRQ              0x1028'6319          Code  Gb  startup_cm7.o [33]
+Cy_SysClk_CheckDividerExisting
+                        0x1028'2fe1    0x2a  Code  Lc  zf_driver_delay.o [53]
+Cy_SysClk_CheckDividerExisting
+                        0x1028'2199    0x2c  Code  Lc  zf_driver_spi.o [53]
+Cy_SysClk_CheckDividerExisting
+                        0x1028'3691    0x2c  Code  Lc  zf_driver_uart.o [53]
+Cy_SysClk_ClkPathGetSource
+                        0x1028'4f45    0x54  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_EcoGetStatus  0x1028'4dd1    0x1a  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_Fast0ClkGetDivider
+                        0x1028'4f19    0x16  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_Fast1ClkGetDivider
+                        0x1028'4f2f    0x16  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_FllGetConfiguration
+                        0x1028'4fa1    0x7e  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_FllGetLockStatus
+                        0x1028'4deb     0xc  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_GetClockGroup
+                        0x1028'3089     0x8  Code  Lc  zf_driver_delay.o [53]
+Cy_SysClk_GetClockGroup
+                        0x1028'227d     0x8  Code  Lc  zf_driver_spi.o [53]
+Cy_SysClk_GetClockGroup
+                        0x1028'3775     0x8  Code  Lc  zf_driver_uart.o [53]
+Cy_SysClk_GetCoreFrequency
+                        0x1028'5665    0x2a  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetEcoFrequency
+                        0x1028'516d    0x32  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetExtFrequency
+                        0x1028'51a1    0x1e  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetFast0Frequency
+                        0x1028'55b9    0x56  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetFast1Frequency
+                        0x1028'560f    0x56  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetFllInputFrequency
+                        0x1028'52c1     0xc  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetFllOutputFrequency
+                        0x1028'52e9    0x78  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetHfClkFrequency
+                        0x1028'553b    0x7a  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetIlo0Frequency
+                        0x1028'51bf    0x32  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetIlo1Frequency
+                        0x1028'51f1    0x32  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetImoFrequency
+                        0x1028'513b    0x32  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetPathFrequency
+                        0x1028'5509    0x32  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetPathSourceFrequency
+                        0x1028'525d    0x64  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetPll400MNo  0x1028'4e35    0x14  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_GetPllInputFrequency
+                        0x1028'52cd    0x1c  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetPllNo      0x1028'4df9    0x12  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_GetPllOutputFrequency
+                        0x1028'5365   0x1a0  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_GetWcoFrequency
+                        0x1028'5223    0x32  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_HfClockGetDivider
+                        0x1028'4ed7    0x42  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_HfClockGetSource
+                        0x1028'4e83    0x54  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_InitGetFreqParams
+                        0x1028'5121    0x1a  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_PeriphAssignDivider
+                        0x1028'3091    0x68  Code  Lc  zf_driver_delay.o [53]
+Cy_SysClk_PeriphAssignDivider
+                        0x1028'2285    0x6a  Code  Lc  zf_driver_spi.o [53]
+Cy_SysClk_PeriphAssignDivider
+                        0x1028'377d    0x6a  Code  Lc  zf_driver_uart.o [53]
+Cy_SysClk_PeriphEnableDivider
+                        0x1028'30f9    0x4c  Code  Lc  zf_driver_delay.o [53]
+Cy_SysClk_PeriphEnableDivider
+                        0x1028'22ef    0x4e  Code  Lc  zf_driver_spi.o [53]
+Cy_SysClk_PeriphEnableDivider
+                        0x1028'37e7    0x4e  Code  Lc  zf_driver_uart.o [53]
+Cy_SysClk_PeriphSetDivider
+                        0x1028'300b    0x7e  Code  Lc  zf_driver_delay.o [53]
+Cy_SysClk_PeriphSetFracDivider
+                        0x1028'21c5    0xb8  Code  Lc  zf_driver_spi.o [53]
+Cy_SysClk_PeriphSetFracDivider
+                        0x1028'36bd    0xb8  Code  Lc  zf_driver_uart.o [53]
+Cy_SysClk_Pll400MGetConfiguration
+                        0x1028'508d    0x84  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_Pll400MGetLockStatus
+                        0x1028'4e49    0x2a  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_PllGetConfiguration
+                        0x1028'5039    0x48  Code  Gb  cy_sysclk.o [35]
+Cy_SysClk_PllGetLockStatus
+                        0x1028'4e0b    0x28  Code  Lc  cy_sysclk.o [35]
+Cy_SysClk_WcoOkay       0x1028'4e75     0xe  Code  Lc  cy_sysclk.o [35]
+Cy_SysInt_InitIRQ       0x1028'4cc5    0x7e  Code  Gb  cy_sysint.o [37]
+Cy_SysInt_SetSystemIrqVector
+                        0x1028'4d43    0x12  Code  Gb  cy_sysint.o [37]
+Cy_SysInt_SystemIrqUserTableRamPointer
+                        0x2808'06ec     0x4  Data  Gb  cy_interrupt_map.o [25]
+Cy_SysLib_DelayCycles   0x1028'72f1          Code  Gb  cy_syslib_iar.o [38]
+Cy_SysLib_EnterCriticalSection
+                        0x1028'7301          Code  Gb  cy_syslib_iar.o [38]
+Cy_SysLib_ExitCriticalSection
+                        0x1028'7309          Code  Gb  cy_syslib_iar.o [38]
+Cy_SysLib_FaultHandler  0x1028'572d    0x90  Code  Gb  cy_syslib.o [38]
+Cy_SysLib_Halt          0x1028'5729     0x4  Code  Gb  cy_syslib.o [38]
+Cy_SysLib_ProcessingFault
+                        0x1028'57d1     0x2  Code  Wk  cy_syslib.o [38]
+Cy_SysLib_SvcHandler    0x1028'74e9     0xc  Code  Wk  cy_syslib.o [38]
+Cy_SystemInitFpuEnable  0x1028'6275    0x1e  Code  Gb  system_tviibh4m_cm7.o [24]
+Cy_SystemIrqUserTable   0x2808'0000   0x6ec  Data  Gb  cy_interrupt_map.o [25]
+Cy_Tcpwm_Counter_Enable
+                        0x1028'4969     0xa  Code  Gb  cy_tcpwm_counter.o [46]
+Cy_Tcpwm_Counter_GetCounter
+                        0x1028'4977     0x4  Code  Gb  cy_tcpwm_counter.o [46]
+Cy_Tcpwm_Counter_Init   0x1028'47e9   0x16c  Code  Gb  cy_tcpwm_counter.o [46]
+Cy_Tcpwm_Counter_SetCounter
+                        0x1028'4973     0x4  Code  Gb  cy_tcpwm_counter.o [46]
+Cy_Tcpwm_TriggerStart   0x1028'497b     0xc  Code  Gb  cy_tcpwm.o [46]
+Cy_u32StartupStackEndAddress
+                        0x1028'6d20          Data  Gb  startup_cm7.o [33]
+Cy_u32StartupStackStartAddress
+                        0x1028'6d1c          Data  Gb  startup_cm7.o [33]
+DebugMon_Handler        0x1028'7589          Code  Wk  startup_cm7.o [33]
+HEAP$$Base              0x280b'dc00           --   Gb  - Linker created -
+HEAP$$Limit             0x280b'e000           --   Gb  - Linker created -
+HEAP_STACK$$Base        0x280b'dc00           --   Gb  - Linker created -
+HEAP_STACK$$Limit       0x280c'0000           --   Gb  - Linker created -
+HardFault_Handler       0x1028'72ad          Code  Wk  startup_cm7.o [33]
+InitRamEcc              0x1028'65df   0x100  Code  Lc  startup.o [33]
+InitRamEccClearArea     0x1028'66df    0x12  Code  Lc  startup.o [33]
+MemManage_Handler       0x1028'757d          Code  Wk  startup_cm7.o [33]
+NMI_Handler             0x1028'7579          Code  Wk  startup_cm7.o [33]
+PendSV_Handler          0x1028'758d          Code  Wk  startup_cm7.o [33]
+Region$$Table$$Base     0x1028'728c           --   Gb  - Linker created -
+Region$$Table$$Limit    0x1028'72ac           --   Gb  - Linker created -
+Reset_Handler           0x1028'6c75          Code  Wk  startup_cm7.o [33]
+SVC_Handler             0x1028'7361          Code  Wk  startup_cm7.o [33]
+Startup_Init            0x1028'6551    0x8e  Code  Gb  startup.o [33]
+SysTick_Handler         0x1028'7591          Code  Wk  startup_cm7.o [33]
+SystemCoreClock         0x2808'0c60     0x4  Data  Gb  system_tviibh4m_cm7.o [24]
+SystemCoreClockUpdate   0x1028'61e1    0x94  Code  Gb  system_tviibh4m_cm7.o [24]
+SystemInit              0x1028'6185    0x5c  Code  Gb  system_tviibh4m_cm7.o [24]
+UsageFault_Handler      0x1028'7585          Code  Wk  startup_cm7.o [33]
+_LC                     0x1028'0081     0x6  Code  Lc  xprintffull_nomb.o [54]
+_LitobFullNoMb          0x1028'0d4d   0x114  Code  Lc  xprintffull_nomb.o [54]
+_PrintfFullNoMb         0x1028'0087   0xc98  Code  Gb  xprintffull_nomb.o [54]
+_Prout                  0x1028'73e1    0x16  Code  Gb  xprout.o [54]
+_PutcharsFullNoMb       0x1028'0eb9    0x2e  Code  Lc  xprintffull_nomb.o [54]
+_SProut                 0x1028'0fc3     0xa  Code  Gb  xsprout.o [54]
+__NVIC_ClearPendingIRQ  0x1028'6755    0x1c  Code  Lc  cy_interrupt_map.o [25]
+__NVIC_ClearPendingIRQ  0x1028'45e1    0x1c  Code  Lc  zf_common_interrupt.o [50]
+__NVIC_EnableIRQ        0x1028'45c5    0x1c  Code  Lc  zf_common_interrupt.o [50]
+__NVIC_SetPriority      0x1028'45fd    0x24  Code  Lc  zf_common_interrupt.o [50]
+__Vectors               0x1028'0000           --   Gb  startup_cm7.o [33]
+__Vectors_End           0x1028'0080          Data  Gb  startup_cm7.o [33]
+__Vectors_Size {Abs}           0x80           --   Gb  startup_cm7.o [33]
+__aeabi_cdcmple         0x1028'11b5          Code  Gb  DblCmpLe.o [55]
+__aeabi_cdrcmple        0x1028'11e9          Code  Gb  DblCmpGe.o [55]
+__aeabi_d2iz            0x1028'1321     0xe  Code  Gb  DblToS32.o [55]
+__aeabi_d2uiz           0x1028'1361     0xe  Code  Gb  DblToU32.o [55]
+__aeabi_ddiv            0x1028'134f    0x12  Code  Gb  DblDiv.o [55]
+__aeabi_dmul            0x1028'137d    0x12  Code  Gb  DblMul.o [55]
+__aeabi_dsub            0x1028'133d    0x12  Code  Gb  DblSub.o [55]
+__aeabi_i2d             0x1028'132f     0xe  Code  Gb  S32ToDbl.o [55]
+__aeabi_ldiv0           0x1028'15c9          Code  Gb  I64DivZer.o [56]
+__aeabi_memclr4         0x1028'4989          Code  Gb  ABImemclr4.o [56]
+__aeabi_memcpy          0x1028'109d          Code  Gb  ABImemcpy.o [56]
+__aeabi_memcpy4         0x1028'10bd          Code  Gb  ABImemcpy.o [56]
+__aeabi_memcpy8         0x1028'10bd          Code  Gb  ABImemcpy.o [56]
+__aeabi_memset          0x1028'3265          Code  Gb  ABImemset.o [56]
+__aeabi_ui2d            0x1028'136f     0xe  Code  Gb  U32ToDbl.o [55]
+__aeabi_uldivmod        0x1028'1391          Code  Gb  I64DivMod.o [56]
+__basic_free            0x1028'4755    0x16  Code  Gb  heap0.o [54]
+__basic_free_intern     0x1028'476b    0x74  Code  Lc  heap0.o [54]
+__basic_malloc          0x1028'46a9    0x18  Code  Gb  heap0.o [54]
+__basic_malloc_intern   0x1028'46c1    0x94  Code  Lc  heap0.o [54]
+__cmain                 0x1028'7311          Code  Gb  cmain.o [56]
+__data_GetMemChunk      0x1028'4d71    0x2c  Code  Gb  xgetmemchunk.o [54]
+__data_GetMemChunk::start
+                        0x2808'0c84     0x4  Data  Lc  xgetmemchunk.o [54]
+__ecc_init_dtcm_end_address {Abs}
+                        0x2000'3fff          Data  Gb  <internal module>
+__ecc_init_dtcm_start_address {Abs}
+                        0x2000'0000          Data  Gb  <internal module>
+__ecc_init_itcm_end_address {Abs}
+                             0x3fff          Data  Gb  <internal module>
+__ecc_init_itcm_start_address {Abs}
+                                0x0          Data  Gb  <internal module>
+__ecc_init_sram_end_address {Abs}
+                        0x280b'ffff          Data  Gb  <internal module>
+__ecc_init_sram_start_address {Abs}
+                        0x2808'0000          Data  Gb  <internal module>
+__exit                  0x1028'15cd    0x14  Code  Gb  exit.o [57]
+__iar_Fail_s            0x1028'0fcd    0x1c  Code  Gb  xfail_s.o [54]
+__iar_Memchr            0x1028'1045          Code  Gb  memchr.o [56]
+__iar_Memset            0x1028'3265          Code  Gb  ABImemset.o [56]
+__iar_Memset4_word      0x1028'4d9d          Code  Gb  ABImemset48.o [56]
+__iar_Memset8_word      0x1028'4d9d          Code  Gb  ABImemset48.o [56]
+__iar_Memset_word       0x1028'326d          Code  Gb  ABImemset.o [56]
+__iar_Strchr            0x1028'0fad          Code  Gb  strchr.o [56]
+__iar_data_init3        0x1028'7241    0x28  Code  Gb  data_init.o [56]
+__iar_frexp             0x1028'1151          Code  Gb  frexp.o [55]
+__iar_frexpl            0x1028'1151          Code  Gb  frexp.o [55]
+__iar_init_vfp          0x1028'7269          Code  Gb  fpinit_M.o [55]
+__iar_ldexp64           0x1028'1231          Code  Gb  ldexp.o [55]
+__iar_lz77_init_single3
+                        0x1028'0f2f    0x7e  Code  Gb  lz77_init_single.o [56]
+__iar_program_start     0x1028'737d          Code  Gb  cstartup_M.o [56]
+__iar_scalbln64         0x1028'1231          Code  Gb  ldexp.o [55]
+__iar_scalbn64          0x1028'1231          Code  Gb  ldexp.o [55]
+__iar_softfp___iar_frexp64
+                        0x1028'1145          Code  Gb  frexp.o [55]
+__iar_softfp___iar_ldexp64
+                        0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp___iar_scalbln64
+                        0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp___iar_scalbn64
+                        0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp_frexp      0x1028'1145          Code  Gb  frexp.o [55]
+__iar_softfp_frexpl     0x1028'1145          Code  Gb  frexp.o [55]
+__iar_softfp_ldexp      0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp_ldexpl     0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp_scalbln    0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp_scalblnl   0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp_scalbn     0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_softfp_scalbnl    0x1028'121d          Code  Gb  ldexp.o [55]
+__iar_vla_alloc2        0x1028'2eb9    0x12  Code  Gb  vla_alloc.o [54]
+__iar_vla_dealloc2      0x1028'2ecb     0x4  Code  Gb  vla_alloc.o [54]
+__iar_zero_init3        0x1028'71e1    0x38  Code  Gb  zero_init3.o [56]
+__low_level_init        0x1028'7331          Code  Gb  startup_cm7.o [33]
+__ramVectors            0x2808'0d00          Data  Gb  startup_cm7.o [33]
+__vector_table          0x1028'0000          Data  Gb  startup_cm7.o [33]
+__vector_table_0x1c     0x1028'001c          Data  Gb  startup_cm7.o [33]
+__write                 0x1028'2def    0x12  Code  Gb  zf_common_debug.o [50]
+_call_main              0x1028'731d          Code  Gb  cmain.o [56]
+_exit                   0x1028'7339          Code  Gb  cexit.o [56]
+abort                   0x1028'15c1     0x6  Code  Gb  abort.o [54]
+ascii_font_6x8          0x1028'6328   0x228  Data  Gb  zf_common_font.o [50]
+ascii_font_8x16         0x1028'57d4   0x5f0  Data  Gb  zf_common_font.o [50]
+assert_interrupt_config
+                        0x1028'4659     0xc  Code  Gb  zf_common_interrupt.o [50]
+clock_init              0x1028'6055    0x16  Code  Gb  zf_common_clock.o [50]
+cs_pin_save             0x2808'0c7c     0x4  Data  Gb  zf_driver_spi.o [53]
+cy_assertFileName       0x2808'0bac    0x18  Data  Gb  cy_syslib.o [38]
+cy_assertLine           0x2808'0c5c     0x4  Data  Gb  cy_syslib.o [38]
+cy_delay32kMs           0x2808'0c70     0x4  Data  Gb  system_tviibh4m_cm7.o [24]
+cy_delayFreqHz          0x2808'0c64     0x4  Data  Gb  system_tviibh4m_cm7.o [24]
+cy_delayFreqKhz         0x2808'0c68     0x4  Data  Gb  system_tviibh4m_cm7.o [24]
+cy_delayFreqMhz         0x2808'0c6c     0x4  Data  Gb  system_tviibh4m_cm7.o [24]
+cy_faultFrame           0x2808'0a58    0x70  Data  Gb  cy_syslib.o [38]
+debug_assert_handler    0x1028'2e01    0x3c  Code  Gb  zf_common_debug.o [50]
+debug_assert_handler::assert_nest_index
+                        0x2808'0c8f     0x1  Data  Lc  zf_common_debug.o [50]
+debug_delay             0x1028'2add    0x36  Code  Lc  zf_common_debug.o [50]
+debug_interrupr_handler
+                        0x1028'2dcf    0x20  Code  Gb  zf_common_debug.o [50]
+debug_output            0x1028'2b13   0x2bc  Code  Lc  zf_common_debug.o [50]
+debug_output_info       0x2808'0c20    0x14  Data  Lc  zf_common_debug.o [50]
+debug_output_init       0x1028'2e5d    0x2a  Code  Gb  zf_common_debug.o [50]
+debug_output_struct_init
+                        0x1028'2e3d    0x20  Code  Gb  zf_common_debug.o [50]
+debug_uart_data         0x2808'0c8e     0x1  Data  Gb  zf_common_debug.o [50]
+debug_uart_fifo         0x2808'0bc4    0x18  Data  Gb  zf_common_debug.o [50]
+delay_clk               0x2808'0748     0x2  Data  Lc  zf_driver_delay.o [53]
+divNumLocator           0x1028'74f4     0x8  Data  Gb  cy_sysclk.o [35]
+driver_timer_mode       0x2808'0c80     0x4  Data  Lc  zf_driver_timer.o [53]
+exit                    0x1028'7335     0x4  Code  Gb  exit.o [54]
+fifo_clear              0x1028'41b1    0x74  Code  Gb  zf_common_fifo.o [50]
+fifo_end_offset         0x1028'4197    0x1a  Code  Lc  zf_common_fifo.o [50]
+fifo_head_offset        0x1028'417d    0x1a  Code  Lc  zf_common_fifo.o [50]
+fifo_init               0x1028'4587    0x3a  Code  Gb  zf_common_fifo.o [50]
+fifo_read_buffer        0x1028'43e7   0x1a0  Code  Gb  zf_common_fifo.o [50]
+fifo_used               0x1028'4225    0x22  Code  Gb  zf_common_fifo.o [50]
+fifo_write_buffer       0x1028'4247   0x1a0  Code  Gb  zf_common_fifo.o [50]
+free                    0x1028'47e5     0x4  Code  Gb  heaptramp0.o [54]
+get_uart_config         0x1028'39cf   0x20a  Code  Lc  zf_driver_uart.o [53]
+gnss_flag               0x2808'0c90     0x1  Data  Gb  zf_device_gnss.o [52]
+gnss_gga_state          0x2808'0c92     0x1  Data  Lc  zf_device_gnss.o [52]
+gnss_receiver_fifo      0x2808'0bdc    0x18  Data  Lc  zf_device_gnss.o [52]
+gnss_rmc_state          0x2808'0c93     0x1  Data  Lc  zf_device_gnss.o [52]
+gnss_state              0x2808'0c91     0x1  Data  Lc  zf_device_gnss.o [52]
+gnss_ths_state          0x2808'0c94     0x1  Data  Lc  zf_device_gnss.o [52]
+gnss_uart_callback      0x1028'6a71    0xe2  Code  Gb  zf_device_gnss.o [52]
+gpio_get_level          0x1028'2f33    0x22  Code  Gb  zf_driver_gpio.o [53]
+gpio_init               0x1028'2f55    0x88  Code  Gb  zf_driver_gpio.o [53]
+gpio_set_level          0x1028'2eef    0x44  Code  Gb  zf_driver_gpio.o [53]
+gps_gga_buffer          0x2808'08d8    0x80  Data  Lc  zf_device_gnss.o [52]
+gps_rmc_buffer          0x2808'0958    0x80  Data  Lc  zf_device_gnss.o [52]
+gps_ths_buffer          0x2808'09d8    0x80  Data  Lc  zf_device_gnss.o [52]
+intFreqInitialized      0x2808'0c8c     0x1  Data  Gb  cy_sysclk.o [35]
+internalBaseFreqInfo    0x2808'0b94    0x18  Data  Gb  cy_sysclk.o [35]
+interrupt_global_disable
+                        0x1028'4631    0x14  Code  Gb  zf_common_interrupt.o [50]
+interrupt_global_enable
+                        0x1028'4621    0x10  Code  Gb  zf_common_interrupt.o [50]
+interrupt_global_flag   0x2808'0c78     0x4  Data  Lc  zf_common_interrupt.o [50]
+interrupt_init          0x1028'4671    0x36  Code  Gb  zf_common_interrupt.o [50]
+interrupt_set_priority  0x1028'4665     0xc  Code  Gb  zf_common_interrupt.o [50]
+ips200_bgcolor          0x2808'0746     0x2  Data  Lc  zf_device_ips200.o [52]
+ips200_clear            0x1028'186d    0x92  Code  Gb  zf_device_ips200.o [52]
+ips200_debug_init       0x1028'1803    0x68  Code  Lc  zf_device_ips200.o [52]
+ips200_display_dir      0x2808'0c96     0x1  Data  Lc  zf_device_ips200.o [52]
+ips200_display_font     0x2808'074b     0x1  Data  Lc  zf_device_ips200.o [52]
+ips200_display_type     0x2808'0c95     0x1  Data  Lc  zf_device_ips200.o [52]
+ips200_height_max       0x2808'0742     0x2  Data  Gb  zf_device_ips200.o [52]
+ips200_init             0x1028'1dad   0x34a  Code  Gb  zf_device_ips200.o [52]
+ips200_pencolor         0x2808'0744     0x2  Data  Lc  zf_device_ips200.o [52]
+ips200_set_color        0x1028'193d     0xe  Code  Gb  zf_device_ips200.o [52]
+ips200_set_dir          0x1028'18ff    0x3e  Code  Gb  zf_device_ips200.o [52]
+ips200_set_region       0x1028'173d    0xc6  Code  Lc  zf_device_ips200.o [52]
+ips200_show_char        0x1028'194b   0x206  Code  Gb  zf_device_ips200.o [52]
+ips200_show_gray_image  0x1028'1c29   0x16c  Code  Gb  zf_device_ips200.o [52]
+ips200_show_string      0x1028'1b55    0xaa  Code  Gb  zf_device_ips200.o [52]
+ips200_width_max        0x2808'0740     0x2  Data  Gb  zf_device_ips200.o [52]
+ips200_write_16bit_data
+                        0x1028'1687    0x54  Code  Gb  zf_device_ips200.o [52]
+ips200_write_16bit_data_array
+                        0x1028'16db    0x62  Code  Lc  zf_device_ips200.o [52]
+ips200_write_8bit_data  0x1028'1649    0x3e  Code  Lc  zf_device_ips200.o [52]
+ips200_write_command    0x1028'15eb    0x5e  Code  Lc  zf_device_ips200.o [52]
+ips200_write_data       0x1028'15e1     0xa  Code  Lc  zf_device_ips200.o [52]
+ips_bl_pin              0x2808'074d     0x1  Data  Lc  zf_device_ips200.o [52]
+ips_cs_pin              0x2808'074e     0x1  Data  Lc  zf_device_ips200.o [52]
+ips_display_init        0x1028'614d     0xe  Code  Gb  ips_display.o [21]
+ips_rst_pin             0x2808'074c     0x1  Data  Lc  zf_device_ips200.o [52]
+ldexp                   0x1028'1231          Code  Gb  ldexp.o [55]
+ldexpl                  0x1028'1231          Code  Gb  ldexp.o [55]
+main                    0x1028'5dc5   0x290  Code  Gb  main_cm7_1.o [48]
+memchr                  0x1028'1045          Code  Gb  memchr.o [56]
+motor_value             0x2808'0c0c    0x14  Data  Gb  small_driver_uart_control.o [21]
+printf                  0x1028'615d    0x28  Code  Gb  printf.o [54]
+putchar                 0x1028'72cd    0x20  Code  Gb  putchar.o [54]
+pwm_all_channel_close   0x1028'4ca5    0x1a  Code  Gb  zf_driver_pwm.o [53]
+scalbln                 0x1028'1231          Code  Gb  ldexp.o [55]
+scalblnl                0x1028'1231          Code  Gb  ldexp.o [55]
+scalbn                  0x1028'1231          Code  Gb  ldexp.o [55]
+scalbnl                 0x1028'1231          Code  Gb  ldexp.o [55]
+scale                   0x1028'0e61    0x46  Code  Lc  xprintffull_nomb.o [54]
+scb_module              0x2808'0724    0x1c  Data  Gb  zf_driver_uart.o [53]
+sec_hand                0x2808'0c88     0x4  Data  Lc  xfail_s.o [54]
+set_wireless_type       0x1028'62d7    0x32  Code  Gb  zf_device_type.o [52]
+shared_data             0x2800'1000  0x584c  Data  Wk  main_cm7_1.o [48]
+spi_get_clk_hsiom       0x1028'23f9    0x28  Code  Lc  zf_driver_spi.o [53]
+spi_get_clk_pin         0x1028'233d    0x28  Code  Lc  zf_driver_spi.o [53]
+spi_get_cs_hsiom        0x1028'2471    0x44  Code  Lc  zf_driver_spi.o [53]
+spi_get_cs_pin          0x1028'23b5    0x44  Code  Lc  zf_driver_spi.o [53]
+spi_get_miso_hsiom      0x1028'2449    0x28  Code  Lc  zf_driver_spi.o [53]
+spi_get_miso_pin        0x1028'238d    0x28  Code  Lc  zf_driver_spi.o [53]
+spi_get_mosi_hsiom      0x1028'2421    0x28  Code  Lc  zf_driver_spi.o [53]
+spi_get_mosi_pin        0x1028'2365    0x28  Code  Lc  zf_driver_spi.o [53]
+spi_init                0x1028'2815   0x2b2  Code  Gb  zf_driver_spi.o [53]
+spi_module              0x2808'06f8    0x10  Data  Gb  zf_driver_spi.o [53]
+spi_write_16bit         0x1028'269b    0xaa  Code  Gb  zf_driver_spi.o [53]
+spi_write_16bit_array   0x1028'2745    0xb6  Code  Gb  zf_driver_spi.o [53]
+spi_write_8bit          0x1028'25f1    0xaa  Code  Gb  zf_driver_spi.o [53]
+sprintf                 0x1028'3651    0x40  Code  Gb  sprintf.o [54]
+strchr                  0x1028'0fad          Code  Gb  strchr.o [56]
+strlen                  0x1028'100d          Code  Gb  strlen.o [56]
+strncmp                 0x1028'6b85    0x2a  Code  Gb  strncmp.o [54]
+strncpy                 0x1028'56b9          Code  Gb  strncpy.o [56]
+switch_transition_length
+                        0x1028'24b5   0x13c  Code  Lc  zf_driver_spi.o [53]
+system_clock            0x2808'0c74     0x4  Data  Gb  zf_common_clock.o [50]
+system_delay_init       0x1028'31a3    0xa6  Code  Gb  zf_driver_delay.o [53]
+system_delay_ms         0x1028'3145    0x5e  Code  Gb  zf_driver_delay.o [53]
+timer_ch                0x2808'074f     0x1  Data  Lc  zf_driver_delay.o [53]
+timer_clear             0x1028'6a53    0x16  Code  Gb  zf_driver_timer.o [53]
+timer_get               0x1028'6a25    0x2e  Code  Gb  zf_driver_timer.o [53]
+type_default_callback   0x1028'62d5     0x2  Code  Lc  zf_device_type.o [52]
+uart0_isr               0x1028'7171    0x12  Code  Gb  cm7_1_isr.o [48]
+uart1_isr               0x1028'7183    0x12  Code  Gb  cm7_1_isr.o [48]
+uart2_isr               0x1028'7195    0x12  Code  Gb  cm7_1_isr.o [48]
+uart3_isr               0x1028'71a7     0xa  Code  Gb  cm7_1_isr.o [48]
+uart4_isr               0x1028'71b1    0x12  Code  Gb  cm7_1_isr.o [48]
+uart5_isr               0x1028'71c3     0xa  Code  Gb  cm7_1_isr.o [48]
+uart6_isr               0x1028'71cd     0xa  Code  Gb  cm7_1_isr.o [48]
+uart_context            0x2808'0750   0x188  Data  Gb  zf_driver_uart.o [53]
+uart_control_callback   0x1028'6bb1    0xba  Code  Gb  small_driver_uart_control.o [21]
+uart_data_buffer        0x2808'0ac8    0x70  Data  Lc  zf_driver_uart.o [53]
+uart_data_buffer_count  0x2808'0c44     0x8  Data  Lc  zf_driver_uart.o [53]
+uart_data_refresh       0x2808'0c4c     0x8  Data  Lc  zf_driver_uart.o [53]
+uart_init               0x1028'3f7d   0x1c0  Code  Gb  zf_driver_uart.o [53]
+uart_isr_func           0x2808'0708    0x1c  Data  Gb  zf_driver_uart.o [53]
+uart_isr_mask           0x1028'38d5    0xfa  Code  Gb  zf_driver_uart.o [53]
+uart_query_byte         0x1028'3c3b    0x74  Code  Gb  zf_driver_uart.o [53]
+uart_receiver           0x2808'0c34    0x10  Data  Gb  zf_device_uart_receiver.o [52]
+uart_receiver_analysis  0x1028'6901    0xcc  Code  Lc  zf_device_uart_receiver.o [52]
+uart_receiver_callback  0x1028'69cd    0x4a  Code  Gb  zf_device_uart_receiver.o [52]
+uart_receiver_callback::length
+                        0x2808'0c98     0x1  Data  Lc  zf_device_uart_receiver.o [52]
+uart_receiver_data      0x2808'0b78    0x1c  Data  Gb  zf_device_uart_receiver.o [52]
+uart_receiver_handler   0x2808'06f4     0x4  Data  Gb  zf_device_type.o [52]
+uart_receiver_interval_time
+                        0x1028'68ed    0x14  Code  Lc  zf_device_uart_receiver.o [52]
+uart_rx_interrupt       0x1028'3dcb   0x1a8  Code  Gb  zf_driver_uart.o [53]
+uart_rx_interrupt_handler
+                        0x1028'71d9     0x8  Code  Gb  mcu_uart_task.o [21]
+uart_tx_interrupt       0x1028'3caf   0x11c  Code  Gb  zf_driver_uart.o [53]
+uart_write_buffer       0x1028'3c01    0x1e  Code  Gb  zf_driver_uart.o [53]
+uart_write_byte         0x1028'3bd9    0x28  Code  Gb  zf_driver_uart.o [53]
+uart_write_string       0x1028'3c1f    0x1c  Code  Gb  zf_driver_uart.o [53]
+wireless_module_uart_handler
+                        0x2808'06f0     0x4  Data  Gb  zf_device_type.o [52]
+wireless_type           0x2808'0c97     0x1  Data  Gb  zf_device_type.o [52]
+wireless_uart_buffer    0x2808'0b38    0x40  Data  Lc  zf_device_wireless_uart.o [52]
+wireless_uart_callback  0x1028'60db    0x1c  Code  Gb  zf_device_wireless_uart.o [52]
+wireless_uart_data      0x2808'0c99     0x1  Data  Lc  zf_device_wireless_uart.o [52]
+wireless_uart_fifo      0x2808'0bf4    0x18  Data  Lc  zf_device_wireless_uart.o [52]
+wireless_uart_init      0x1028'60f7    0x40  Code  Gb  zf_device_wireless_uart.o [52]
+wireless_uart_send_string
+                        0x1028'6071    0x6a  Code  Gb  zf_device_wireless_uart.o [52]
+zf_debug_assert_enable  0x2808'074a     0x1  Data  Lc  zf_common_debug.o [50]
+zf_debug_init_flag      0x2808'0c8d     0x1  Data  Lc  zf_common_debug.o [50]
+
+
+[1] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\adc_11722776235721520015.dir
+[2] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\audioss_1346650047966882938.dir
+[3] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\button_4990804375159372270.dir
+[4] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\canfd_1800690984773873875.dir
+[5] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\cpu_15938736945165268644.dir
+[6] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\crypto_1190170608956581615.dir
+[7] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\dma_12106025507578611576.dir
+[8] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\driver_17621554013758606602.dir
+[9] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\eth_phy_18133017486186456677.dir
+[10] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ethernet_6029839089178797009.dir
+[11] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\evtgen_3404189088603873129.dir
+[12] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\flash_8529866181315662935.dir
+[13] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\flash_864493325053435817.dir
+[14] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\gpio_3999404635324069351.dir
+[15] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\ipc_10145506163450686023.dir
+[16] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\lin_18429031207028094880.dir
+[17] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\lvd_6353935867039560245.dir
+[18] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\mcwdt_4052485907822033969.dir
+[19] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\module_15521746999243863668.dir
+[20] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\mpu_5663187252346826382.dir
+[21] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\part_task_15312577551113236765.dir
+[22] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\power_14453085144426420577.dir
+[23] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\prot_10722960861768657883.dir
+[24] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\rev_b_4986922561640112550.dir
+[25] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\rev_b_6162237342861132223.dir
+[26] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\scb_15490842639181808494.dir
+[27] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sd_host_2982766354293506895.dir
+[28] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\semihosting_143864889731838620.dir
+[29] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smartio_5451710003740070188.dir
+[30] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_427648126384146252.dir
+[31] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\smif_mem_6470536964353725183.dir
+[32] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\srom_13018798572330080582.dir
+[33] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\startup_479057977785470282.dir
+[34] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sw_timer_4215635015939382130.dir
+[35] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysclk_16149231235676103872.dir
+[36] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysflt_12293435975120599261.dir
+[37] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysint_7435970359207984181.dir
+[38] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syslib_16330585751512546975.dir
+[39] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syspm_10887939769544754770.dir
+[40] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysreghc_17676636058511625587.dir
+[41] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysreset_14586141425677365288.dir
+[42] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\sysrtc_10747768817563771611.dir
+[43] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\systick_16016591671695740695.dir
+[44] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\syswdt_9118657615806274156.dir
+[45] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\task_6200921306491926265.dir
+[46] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\tcpwm_422923530147891246.dir
+[47] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\trigmux_9729677290734583340.dir
+[48] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\user_8514941877209965082.dir
+[49] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\utils_13671258828325163186.dir
+[50] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_common_1201165462030747823.dir
+[51] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_components_14936052685886095442.dir
+[52] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_device_6570275422786408770.dir
+[53] = D:\Competition\21st smart car\Car\Legged_Wheel_co - no_Menu - 0core_cllect\Legged_Wheel_co\project\iar\Debug_m7_1\Obj\zf_driver_11922370083829174090.dir
+[54] = dl7M_tln.a
+[55] = m7M_tlv.a
+[56] = rt7M_tl.a
+[57] = shb_l.a
+[58] = zf_device_config.a
+
+  26'406 bytes of readonly  code memory
+   3'840 bytes of readonly  data memory
+  12'570 bytes of readwrite data memory (+ 22'604 absolute)
+
+Errors: none
+Warnings: none
